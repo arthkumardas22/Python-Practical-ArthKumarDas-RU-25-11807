@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<students threshold="60">
+  <student id="1">
+    <name>Aarav</name>
+    <branch>CSE</branch>
+    <score>88.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="2">
+    <name>Bhavna</name>
+    <branch>CSE</branch>
+    <score>92.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="4">
+    <name>Divya</name>
+    <branch>ECE</branch>
+    <score>76.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="5">
+    <name>Esha</name>
+    <branch>ME</branch>
+    <score>67.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="7">
+    <name>Gauri</name>
+    <branch>CSE</branch>
+    <score>81.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="9">
+    <name>Ishita</name>
+    <branch>ME</branch>
+    <score>95.0</score>
+    <status>Pass</status>
+  </student>
+  <student id="11">
+    <name>Kavya</name>
+    <branch>ECE</branch>
+    <score>71.0</score>
+    <status>Pass</status>
+  </student>
+</students>
